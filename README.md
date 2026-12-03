@@ -54,3 +54,5 @@ JDK 21, IntelliJ IDEA, Maven, XAMPP con MySQL activo (puerto 3306), MySQL Workbe
 Registrar Titular/Alternativa/Especial, probar un 4.º pedido del mismo cliente, superar el límite de 3 Edición Especial,
 editar, eliminar, avanzar estados hasta "Entregada" y verificar con:
 `SELECT * FROM cacique.camiseta ORDER BY id;`
+
+.
