@@ -5,7 +5,9 @@ import cl.duoc.cacique.exception.ReglaNegocioException;
 import cl.duoc.cacique.model.Camiseta;
 import cl.duoc.cacique.model.EstadoPedido;
 import cl.duoc.cacique.model.Hincha;
+
 import cl.duoc.cacique.model.TipoCamiseta;
+
 
 import java.sql.SQLException;
 import java.util.ArrayList;
@@ -13,9 +15,9 @@ import java.util.Collections;
 import java.util.List;
 
 /**
- * Centraliza las operaciones sobre la colección de camisetas y aplica las reglas de negocio
- * (R1, R2, R3). Opera solo con la interfaz {@link CamisetaDAO}; el controlador solo habla con esta clase.
- */
+ *  Centraliza las operaciones sobre la colección de camisetas y aplica las reglas de negocio
+ *  (R1, R2, R3). Opera solo con la interfaz {@link CamisetaDAO}; el controlador solo habla con esta clase.
+ * /
 public class CamisetaRepository {
 
     public static final int MAX_CAMISETAS_POR_CLIENTE = 3;   // R2
