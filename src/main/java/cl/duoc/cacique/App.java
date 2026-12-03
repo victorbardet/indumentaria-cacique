@@ -14,7 +14,7 @@ public class App extends Application {
 
     @Override
     public void start(Stage stage) throws IOException {
-        // Único lugar que conoce la implementación concreta del DAO: se inyecta al Repository
+          //   Único lugar que conoce la implementación concreta del DAO: se inyecta al Repository
         CamisetaRepository repositorio = new CamisetaRepository(new CamisetaDAOImpl());
 
         FXMLLoader loader = new FXMLLoader(App.class.getResource("view/main-view.fxml"));
