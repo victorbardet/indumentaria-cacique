@@ -7,8 +7,7 @@ import java.sql.SQLException;
 /** Crea conexiones JDBC. Valores de demostración (XAMPP): usuario root, clave vacía. */
 public class ConexionBD {
 
-    private static final String URL =
-            "jdbc:mysql://localhost:3306/cacique";
+    private static final String URL = "jdbc:mysql://localhost:3306/cacique";
     private static final String USUARIO = "root";
     private static final String CLAVE = "1234";
 
