@@ -2,7 +2,9 @@
 -- ADVERTENCIA: borra la base de datos anterior.
 -- Esquema en 3FN: la entidad Camiseta (datos comunes) se especializa en tres tablas 1:1
 -- (titular, alternativa, especial). El precio del servicio NO se almacena: se calcula en el modelo
--- (calcularServicio()), porque depende de parches / manga / caja (evita dependencia transitiva).
+-- (calcularServicio()), porque depende de parches / manga / caja (evita dependencia transitiva)
+
+
 DROP DATABASE IF EXISTS cacique;
 CREATE DATABASE cacique CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 USE cacique;
@@ -60,6 +62,7 @@ CREATE TABLE alternativa (
     CONSTRAINT ck_alt_manga CHECK (manga IN ('corta','larga')),
     CONSTRAINT ck_alt_nombre CHECK (CHAR_LENGTH(nombre_dorsal) BETWEEN 3 AND 15)
 ) ENGINE=InnoDB;
+
 
 -- Datos propios de la Edición Especial
 CREATE TABLE especial (
