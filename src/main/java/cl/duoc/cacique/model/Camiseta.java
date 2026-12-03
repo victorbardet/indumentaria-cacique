@@ -5,11 +5,11 @@ import cl.duoc.cacique.util.Validador;
 import java.util.regex.Pattern;
 
 /**
- * Entidad principal (C1). Clase abstracta: cada tipo define su propio cálculo de servicio (C2),
- * formato de identificador (C5) y descripción de la personalización.
+ * Entidad principal  (C1). Clase abstracta: cada tipo define su propio cálculo de servicio (C2),
+ * formato de identificador  (C5) y descripción de la personalización.
  *
- * Comportamiento común (C3): calcularServicio(), describirPersonalizacion() y
- * un único flujo de estados (EstadoPedido) para todas las camisetas.
+ * Comportamiento común  (C3): calcularServicio(), describirPersonalizacion() y
+ * un único flujo de estados  (EstadoPedido) para todas las camisetas.
  */
 public abstract class Camiseta implements Estampable {
 
