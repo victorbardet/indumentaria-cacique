@@ -1,0 +1,24 @@
+/* Hoja de estilos de la aplicación (RF7). El diseño base sigue el de Maquinaria;
+   aquí solo quedan los acentos del tema Colo-Colo (I1) y los colores por estado (I2). */
+
+.precio    { -fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #8a6d00; }
+.indicadores { -fx-font-weight: bold; -fx-text-fill: #8a6d00; }
+.resumen   { -fx-text-fill: #111111; }
+
+.boton-principal { -fx-background-color: #111111; -fx-text-fill: #d4af37; -fx-font-weight: bold; }
+.boton-peligro   { -fx-background-color: #b3261e; -fx-text-fill: white; }
+.boton-estado    { -fx-background-color: #d4af37; -fx-text-fill: #111111; -fx-font-weight: bold; }
+
+.mensaje-error { -fx-text-fill: #b3261e; -fx-font-weight: bold; }
+.mensaje-ok    { -fx-text-fill: #1b6e2d; -fx-font-weight: bold; }
+
+/* I2: una fila distinta por estado */
+.table-row-cell.fila-recibida   { -fx-background-color: #fff3c4; }
+.table-row-cell.fila-estampado  { -fx-background-color: #cfe3ff; }
+.table-row-cell.fila-lista      { -fx-background-color: #cdeccf; }
+.table-row-cell.fila-entregada  { -fx-background-color: #dcdcdc; -fx-opacity: 0.85; }
+.table-row-cell.fila-recibida:selected,
+.table-row-cell.fila-estampado:selected,
+.table-row-cell.fila-lista:selected,
+.table-row-cell.fila-entregada:selected { -fx-background-color: #d4af37; }
+.table-row-cell:selected .text { -fx-fill: #111111; }
